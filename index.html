@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deepak — B.Tech CDS Student & Aspiring Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">D<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <svg class="pulse-line" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+      <path id="pulsePath" d="M0,150 L200,150 L230,60 L260,240 L290,150 L1200,150"
+            fill="none" stroke="url(#pulseGrad)" stroke-width="2.5" />
+      <defs>
+        <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+          <stop offset="20%" stop-color="#2DD4BF" stop-opacity="1"/>
+          <stop offset="55%" stop-color="#8B7CF6" stop-opacity="1"/>
+          <stop offset="100%" stop-color="#8B7CF6" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <div class="grid-fade"></div>
+  </div>
+
+  <div class="hero-content reveal">
+    <p class="eyebrow">// building things, one commit at a time</p>
+    <h1 class="hero-title">Hi, I'm <span class="accent-text">Deepak</span></h1>
+    <p class="hero-tagline">B.Tech CDS Student <span class="sep">•</span> Aspiring Developer <span class="sep">•</span> Exploring AI &amp; Web Technologies</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="Deepak_Resume.pdf" download class="btn btn-secondary">Download Resume</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-eyebrow reveal">01 — About</p>
+    <h2 class="section-title reveal">About Me</h2>
+    <div class="about-grid">
+      <p class="about-text reveal">
+        I'm a 2nd-year <strong>B.Tech CDS</strong> student at <strong>Sai University</strong>, currently figuring out
+        how far curiosity and a good idea can take a project. I enjoy working across web development,
+        data structures &amp; algorithms, and the fast-moving world of AI — from prompt engineering to
+        building small AI agents. Most of my learning so far has come from hands-on academic projects,
+        where I get to take an idea from a rough concept to something interactive people can actually use.
+        I care about clean interfaces, practical problem-solving, and building digital experiences that feel
+        thoughtful rather than just functional.
+      </p>
+      <div class="about-card glass reveal">
+        <div class="about-card-row"><span>Name</span><strong>Deepak</strong></div>
+        <div class="about-card-row"><span>Course</span><strong>B.Tech – CDS</strong></div>
+        <div class="about-card-row"><span>Year</span><strong>2nd Year</strong></div>
+        <div class="about-card-row"><span>University</span><strong>Sai University, India</strong></div>
+        <div class="about-card-row"><span>Email</span><strong class="email-small">lakshmideepak.y-29@scds.saiuniversity.edu.in</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="section-eyebrow reveal">02 — Skills</p>
+    <h2 class="section-title reveal">What I Work With</h2>
+
+    <div class="skills-group reveal">
+      <h3 class="skills-group-title">Web Development</h3>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">&lt;/&gt;</span><span>HTML</span></div>
+        <div class="skill-card"><span class="skill-icon">◆</span><span>CSS</span></div>
+        <div class="skill-card"><span class="skill-icon">JS</span><span>JavaScript</span></div>
+      </div>
+    </div>
+
+    <div class="skills-group reveal">
+      <h3 class="skills-group-title">Programming &amp; DSA</h3>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">→</span><span>Linear Search</span></div>
+        <div class="skill-card"><span class="skill-icon">÷</span><span>Binary Search</span></div>
+        <div class="skill-card"><span class="skill-icon">↕</span><span>Insertion Sort</span></div>
+        <div class="skill-card"><span class="skill-icon">O(n)</span><span>Time &amp; Space Complexity</span></div>
+      </div>
+    </div>
+
+    <div class="skills-group reveal">
+      <h3 class="skills-group-title">AI &amp; Emerging Technology</h3>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">✦</span><span>Generative AI</span></div>
+        <div class="skill-card"><span class="skill-icon">⌘</span><span>Prompt Engineering</span></div>
+        <div class="skill-card"><span class="skill-icon">◎</span><span>AI Agents</span></div>
+        <div class="skill-card"><span class="skill-icon">⚙</span><span>AI-assisted Development</span></div>
+      </div>
+    </div>
+
+    <div class="skills-group reveal">
+      <h3 class="skills-group-title">Creative &amp; Design</h3>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">▢</span><span>UI/UX Concepts</span></div>
+        <div class="skill-card"><span class="skill-icon">▤</span><span>Landing Page Design</span></div>
+        <div class="skill-card"><span class="skill-icon">◈</span><span>Product Concept Development</span></div>
+        <div class="skill-card"><span class="skill-icon">✧</span><span>Interactive Web Experiences</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-eyebrow reveal">03 — Projects</p>
+    <h2 class="section-title reveal">Things I've Built</h2>
+
+    <div class="projects-grid">
+      <article class="project-card glass reveal">
+        <div class="project-tag">Academic Project</div>
+        <h3>AquaPulse — Smart Water Bottle</h3>
+        <p>Created a smart water bottle concept designed for university students. Worked on the product
+          brief, target users, features, benefits, unique selling proposition, and product visualization,
+          along with an interactive landing page built using HTML, CSS and JavaScript.</p>
+        <div class="project-stack">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Product Design</span>
+        </div>
+        <a href="#projects" class="project-link">View Project <span class="arrow">→</span></a>
+      </article>
+
+      <article class="project-card glass reveal">
+        <div class="project-tag">Web Development</div>
+        <h3>Interactive Web Projects</h3>
+        <p>Explored modern web interfaces with attractive layouts, animations and interactive elements —
+          focused on creating engaging and user-friendly digital experiences from the ground up.</p>
+        <div class="project-stack">
+          <span>HTML</span><span>CSS</span><span>UI/UX</span><span>Animation</span>
+        </div>
+        <a href="#projects" class="project-link">View Project <span class="arrow">→</span></a>
+      </article>
+
+      <article class="project-card glass reveal">
+        <div class="project-tag">AI & Emerging Tech</div>
+        <h3>AI &amp; Emerging Technology Projects</h3>
+        <p>Worked on academic activities involving AI agents, chatbots, AI decision-making, prompt
+          engineering, and human verification approaches for important AI actions.</p>
+        <div class="project-stack">
+          <span>AI Agents</span><span>Prompt Engineering</span><span>Generative AI</span>
+        </div>
+        <a href="#projects" class="project-link">View Project <span class="arrow">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION + COURSEWORK + STRENGTHS + INTERESTS -->
+<section class="section section-alt" id="education">
+  <div class="container">
+    <p class="section-eyebrow reveal">04 — Background</p>
+    <h2 class="section-title reveal">Education &amp; More</h2>
+
+    <div class="bg-grid">
+      <div class="bg-card glass reveal">
+        <h3 class="bg-card-title">Education</h3>
+        <div class="edu-item">
+          <p class="edu-degree">B.Tech – CDS</p>
+          <p class="edu-uni">Sai University</p>
+          <p class="edu-meta">2nd Year <span class="sep">•</span> Expected Graduation: 2029</p>
+        </div>
+      </div>
+
+      <div class="bg-card glass reveal">
+        <h3 class="bg-card-title">Relevant Coursework</h3>
+        <ul class="pill-list">
+          <li>Web Development</li>
+          <li>Data Structures &amp; Algorithms</li>
+          <li>Artificial Intelligence</li>
+          <li>Emerging Technologies</li>
+        </ul>
+      </div>
+
+      <div class="bg-card glass reveal">
+        <h3 class="bg-card-title">Strengths</h3>
+        <ul class="pill-list">
+          <li>Creative problem-solving</li>
+          <li>Quick learner</li>
+          <li>Practical project development</li>
+          <li>Exploring new technologies</li>
+          <li>User-focused design</li>
+        </ul>
+      </div>
+
+      <div class="bg-card glass reveal">
+        <h3 class="bg-card-title">Career Interests</h3>
+        <ul class="pill-list">
+          <li>Web Development</li>
+          <li>Front-End Development</li>
+          <li>Artificial Intelligence</li>
+          <li>Emerging Technologies</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section class="section" id="resume">
+  <div class="container">
+    <p class="section-eyebrow reveal">05 — Resume</p>
+    <h2 class="section-title reveal">My Resume</h2>
+    <p class="section-sub reveal">Have a look right here, or grab a copy for later.</p>
+
+    <div class="resume-panel glass reveal">
+      <div class="resume-panel-header">
+        <div class="resume-file-info">
+          <span class="pdf-badge">PDF</span>
+          <span>Deepak_Resume.pdf</span>
+        </div>
+        <a href="Deepak_Resume.pdf" download class="btn btn-primary btn-sm">Download Resume</a>
+      </div>
+      <div class="resume-embed-wrap">
+        <embed src="Deepak_Resume.pdf" type="application/pdf" class="resume-embed" />
+        <p class="resume-fallback">
+          Your browser may not display embedded PDFs. <a href="Deepak_Resume.pdf" target="_blank" rel="noopener">Open the resume in a new tab</a> instead.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <p class="section-eyebrow reveal">06 — Contact</p>
+    <h2 class="section-title reveal">Let's Talk</h2>
+    <p class="section-sub reveal">Have a project, an idea, or just want to connect? Send a message.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-info-card glass">
+          <span class="contact-icon">✉</span>
+          <div>
+            <p class="contact-label">Email</p>
+            <a href="mailto:lakshmideepak.y-29@scds.saiuniversity.edu.in" class="contact-value">lakshmideepak.y-29@scds.saiuniversity.edu.in</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about what you have in mind..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>Designed &amp; built by Deepak <span class="dot">•</span> <span id="year"></span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
